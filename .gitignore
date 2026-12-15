@@ -1,0 +1,30 @@
+# Local Python environment and test output
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+*.log
+*.tmp
+*.pending
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Per-installation pairing, Wi-Fi credentials and inbox
+*.dpapi
+*.der
+*.pem
+*.key
+*.pfx
+*.db
+*.sqlite*
+*.json
+*.bin
+*.z
+backups/
+orbit-original.py
+monitor-original.py
